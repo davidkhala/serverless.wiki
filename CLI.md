@@ -1,6 +1,6 @@
 
 ## Install 
-require Node 14+
+require Node 16+
 
 ```npm i -g @serverless/cloud```
 
