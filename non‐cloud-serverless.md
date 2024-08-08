@@ -1,6 +1,7 @@
 # [OpenFaaS](https://www.openfaas.com/)
 
-# [Kubeless](https://github.com/kubeless/kubeless).
+# [Kubeless](https://github.com/kubeless/kubeless)
+Deprecated
 
 # [Apache OpenWhisk](https://openwhisk.apache.org/)
 - Sponsored by IBM
